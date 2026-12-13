@@ -585,13 +585,13 @@ body::before {
 /* Photo backdrops */
 .mv, #first-visit, #updates, #clinic, .menu-band, .feature { position: relative; isolation: isolate; }
 .mv::before, #first-visit::before, #updates::before, #clinic::before, .menu-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
-.mv::before { background-image: url("img/bg-corridor.jpg"); }
-#first-visit::before { background-image: url("img/bg-building.jpg"); }
-#updates::before { background-image: url("img/bg-room.jpg"); }
-#clinic::before { background-image: url("img/bg-clinic.jpg"); }
+.mv::before { background-image: url("img/bg.jpg"); }
+#first-visit::before { background-image: url("img/bg-blue.jpg"); }
+#updates::before { background-image: url("img/bg-blue.jpg"); }
+#clinic::before { background-image: url("img/bg-blue.jpg"); }
 .menu-band { background: none; }
-.menu-band::before { background-image: linear-gradient(rgba(44, 62, 92, .8), rgba(44, 62, 92, .8)), url("img/bg-portrait.jpg"); }
-.feature { background: url("img/bg-portrait.jpg") center / cover; border-radius: 24px; border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); }
+.menu-band::before { background-image: linear-gradient(rgba(44, 62, 92, .8), rgba(44, 62, 92, .8)), url("img/bg-blue.jpg"); }
+.feature { background: url("img/bg-blue.jpg") center / cover; border-radius: 24px; border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); }
 /* the sections that carry a photo backdrop don't also get the plain panel tint */
 #first-visit.sec-panel, #clinic.sec-panel { background: none; }
 
