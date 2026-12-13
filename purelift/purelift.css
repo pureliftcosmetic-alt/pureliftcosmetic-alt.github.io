@@ -585,7 +585,7 @@ body::before {
 /* Photo backdrops */
 .mv, #first-visit, #updates, #clinic, .menu-band, .feature { position: relative; isolation: isolate; }
 .mv::before, #first-visit::before, #updates::before, #clinic::before, .menu-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
-.mv::before { background-image: url("img/bg.jpg"); }
+.mv::before { background-image: url("img/bg-blue.jpg"); }
 #first-visit::before { background-image: url("img/bg-blue.jpg"); }
 #updates::before { background-image: url("img/bg-blue.jpg"); }
 #clinic::before { background-image: url("img/bg-blue.jpg"); }
