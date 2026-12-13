@@ -585,13 +585,13 @@ body::before {
 /* Photo backdrops */
 .mv, #first-visit, #updates, #clinic, .menu-band, .feature { position: relative; isolation: isolate; }
 .mv::before, #first-visit::before, #updates::before, #clinic::before, .menu-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
-.mv::before { background-image: url("img/bg-blue.jpg"); }
-#first-visit::before { background-image: url("img/bg-blue.jpg"); }
-#updates::before { background-image: url("img/bg-blue.jpg"); }
-#clinic::before { background-image: url("img/bg-blue.jpg"); }
+.mv::before { background-image: url("img/bg-corridor.jpg"); }
+#first-visit::before { background-image: url("img/bg-building.jpg"); }
+#updates::before { background-image: url("img/bg-room.jpg"); }
+#clinic::before { background-image: url("img/bg-clinic.jpg"); }
 .menu-band { background: none; }
-.menu-band::before { background-image: linear-gradient(rgba(44, 62, 92, .8), rgba(44, 62, 92, .8)), url("img/bg-blue.jpg"); }
-.feature { background: url("img/bg-blue.jpg") center / cover; border-radius: 24px; border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); }
+.menu-band::before { background-image: linear-gradient(rgba(44, 62, 92, .8), rgba(44, 62, 92, .8)), url("img/bg-portrait.jpg"); }
+.feature { background: url("img/bg-portrait.jpg") center / cover; border-radius: 24px; border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); }
 /* the sections that carry a photo backdrop don't also get the plain panel tint */
 #first-visit.sec-panel, #clinic.sec-panel { background: none; }
 
@@ -688,3 +688,159 @@ body::before {
 /* Gallery logo tile */
 .insta-logo { display: grid; place-items: center; background: var(--glass-inner); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); }
 .insta-logo img { width: 62%; height: auto; object-fit: contain; }
+
+
+/* =========================================================
+   PureLift white-background theme override
+   Keeps the existing layout, typography, images and components.
+   ========================================================= */
+:root {
+  --ground: #ffffff;
+  --panel: #f7f9fb;
+  --card: #ffffff;
+  --soft: #f5f7f9;
+  --tint: #eaf3f8;
+  --line: rgba(31, 43, 71, .14);
+  --ink: #2b2b33;
+  --muted: #555b65;
+  --accent: #4a8fb3;
+  --accent-ink: #2c6e88;
+  --navy: #2c6e88;
+  --book: #3199ce;
+  --call: #0c4a6e;
+  --glass: rgba(255, 255, 255, .96);
+  --glass-inner: rgba(255, 255, 255, .98);
+  --glass-strong: #ffffff;
+  --glass-panel: rgba(255, 255, 255, .98);
+  --glass-edge: rgba(31, 43, 71, .12);
+  --glass-shadow: 0 8px 24px -14px rgba(31, 43, 71, .22);
+  --glass-blur: none;
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #ffffff !important;
+}
+
+body::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Remove decorative photographic/gradient backdrops from section backgrounds.
+   Inline content images (such as the hero tiles and feature image) are retained. */
+.mv::before,
+#first-visit::before,
+#updates::before,
+#clinic::before,
+.menu-band::before {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+.mv,
+#first-visit,
+#updates,
+#clinic,
+.feature,
+.menu-band {
+  background: #ffffff !important;
+}
+
+.sec-panel,
+.info-box {
+  background: #f7f9fb !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border-color: var(--line);
+}
+
+/* Make the treatment menu readable on its new white background. */
+.menu-band {
+  color: var(--ink) !important;
+}
+.menu-band .h2,
+.menu-band .h2 em,
+.menu-band em,
+.menu-list a {
+  color: var(--navy) !important;
+}
+.menu-circle {
+  background: #f7f9fb !important;
+  border: 1px solid var(--line);
+}
+.menu-circle svg {
+  stroke: var(--navy);
+}
+
+/* Use solid white/light surfaces instead of translucent glass. */
+.cpb,
+.info-box,
+.news,
+.promise-list li,
+.pillars li,
+.stat,
+.fv-box,
+.update,
+.person,
+.teach li,
+.kb-card a,
+.partners-box,
+.faq,
+.clinic,
+.article,
+.wx-tags li,
+.feature-copy {
+  background: #ffffff !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border-color: var(--line);
+}
+
+.news,
+.strip,
+.insta li {
+  background-color: #ffffff;
+}
+
+.feature {
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px -14px rgba(31, 43, 71, .22);
+}
+.feature-copy {
+  background: rgba(255, 255, 255, .96) !important;
+}
+.feature-line {
+  background: #f5f7f9;
+}
+
+.mv-tile-text::before {
+  background: rgba(255, 255, 255, .82);
+}
+
+.topbar {
+  background: #f7f9fb;
+}
+
+.lang-menu,
+.drawer-panel,
+.qr-dialog {
+  background: #ffffff;
+}
+
+.footer {
+  /* Retain the dark footer for contrast and visual separation. */
+  background: #111114;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass: #ffffff;
+    --glass-inner: #ffffff;
+    --glass-strong: #ffffff;
+    --glass-panel: #ffffff;
+    --glass-blur: none;
+  }
+}
