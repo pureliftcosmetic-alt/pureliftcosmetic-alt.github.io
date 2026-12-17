@@ -558,12 +558,21 @@
 
 <!-- Fixed booking buttons (bottom right on desktop, a bar along the bottom on phones) -->
 <div class="fcta">
+  <!--
   <a class="fcta-btn fcta-book" href="#clinic" data-booking><svg aria-hidden="true"><use href="#i-cal"/></svg><span lang="en">Book online</span><span lang="zh-Hans">网上预约</span></a>
+  -->
+  
   <a class="fcta-btn fcta-call" href="tel:+61452600804" data-phone><svg aria-hidden="true"><use href="#i-phone"/></svg><span lang="en">Call us</span><span lang="zh-Hans">电话预约</span></a>
   <button class="fcta-btn fcta-wx" type="button" data-qr="wechat"><svg aria-hidden="true"><use href="#i-wechat"/></svg><span lang="en">WeChat</span><span lang="zh-Hans">添加微信</span></button>
 </div>
 
 <dialog class="qr-dialog" id="qr-dialog" aria-labelledby="qr-h">
+  <div data-qr-panel="instagram">
+    <h2><span lang="en">Follow PureLift on Instagram</span><span lang="zh-Hans">关注 PureLift Instagram</span></h2>
+    <img class="qr-img" src="img/qr-instagram.png" alt="Instagram QR code for PureLift Cosmetic" width="443" height="430">
+    <p><span lang="en">Scan with your phone camera.</span><span lang="zh-Hans">请使用手机相机扫描。</span><br><a href="https://www.instagram.com/purelift_cosmetic/" target="_blank" rel="noopener">@purelift_cosmetic</a></p>
+  </div>
+  
   <div data-qr-panel="wechat">
     <h2 id="qr-h"><span lang="en">Add PureLift on WeChat</span><span lang="zh-Hans">添加 PureLift 微信</span></h2>
     <img class="qr-img" src="img/qr-wechat.png" alt="WeChat QR code for PureLift Cosmetic" width="604" height="616">
