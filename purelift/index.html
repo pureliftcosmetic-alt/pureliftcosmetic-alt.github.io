@@ -32,6 +32,30 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/noto-sans-latin-400-normal.woff2" crossorigin>
 <link rel="stylesheet" href="purelift.css">
 <link rel="stylesheet" href="cards.css">
+
+      <style>
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .product img {
+            width: 150px;
+            height: 120px;
+            object-fit: cover;
+        }
+
+        .description {
+            flex: 1;
+        }
+    </style>
+
+  
 </head>
 <!-- class="draft" shows the banner and highlights every [placeholder]. Remove it at launch. -->
 <body class="draft">
@@ -416,17 +440,17 @@
   -->
   <!-- FAQ -->
   <section class="sec" id="faq">
-    <div class="wrap">
-      <h2 class="h2"><span lang="en">Shop</span><span lang="zh-Hans">常见问题</span></h2>
-      <section class="products" aria-label="Products">
-      <article class="card">
-        <img src="img/mask-1.jpg" alt="product 1" />
-        <div class="details"><div class="category">Mask</div><h3>Mask</h3><p class="description">Comfortable, versatile sneakers for your daily adventures.</p><div class="buy-row"><span class="price">$89.00</span>></div></div>
-      </article>
-    
-    </section>
 
+    <div class="product">
+        <img src="img/mask-1.jpg"
+             alt="Face Mask">
+        <div class="description">
+            <h2>Face Mask</h2>
+            <p>Face Mask description</p>
+            <p><strong>$24.00</strong></p>
+        </div>
     </div>
+    
   </section>
 
 <!-- Clinical teaching -->
